@@ -1,0 +1,52 @@
+@import "leaflet/dist/leaflet.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+}
+
+/* Sunum modu: 1920x1080 projeksiyon ekranında daha iri ve okunaklı tipografi */
+.presentation-mode {
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Harita çevrimdışı arka plan ızgarası (OpenStreetMap karoları yüklenemediğinde) */
+.offline-map-grid {
+  background-color: #eef2f6;
+  background-image:
+    linear-gradient(to right, rgba(100, 116, 139, 0.16) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(100, 116, 139, 0.16) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Leaflet kontrol ve atıf katmanının her zaman net okunması */
+.leaflet-container {
+  font-family: inherit;
+  background-color: #eef2f6;
+}
+
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.92) !important;
+  color: #0f172a !important;
+  font-size: 11px !important;
+  padding: 2px 8px !important;
+  border-top-left-radius: 6px;
+}

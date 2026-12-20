@@ -1,0 +1,42 @@
+[
+  {
+    "id": "su",
+    "name": "Su idaresi",
+    "shortName": "Su",
+    "color": "#0072B2",
+    "dayRange": "Gün 3–8",
+    "startDay": 3,
+    "endDay": 8,
+    "pipeLabel": "İçme suyu + atık su hattı"
+  },
+  {
+    "id": "dogalgaz",
+    "name": "Doğalgaz dağıtım şirketi",
+    "shortName": "Doğalgaz",
+    "color": "#D55E00",
+    "dayRange": "Gün 9–13",
+    "startDay": 9,
+    "endDay": 13,
+    "pipeLabel": "Orta basınç doğalgaz borusu"
+  },
+  {
+    "id": "elektrik",
+    "name": "Elektrik dağıtım şirketi",
+    "shortName": "Elektrik",
+    "color": "#E69F00",
+    "dayRange": "Gün 14–18",
+    "startDay": 14,
+    "endDay": 18,
+    "pipeLabel": "Alçak/orta gerilim kablo kanalı"
+  },
+  {
+    "id": "internet",
+    "name": "İnternet operatörleri",
+    "shortName": "İnternet",
+    "color": "#CC79A7",
+    "dayRange": "Gün 19–22",
+    "startDay": 19,
+    "endDay": 22,
+    "pipeLabel": "Fiber çoklu boru + boş yedek kanal"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "S1",
+    "code": "S-01",
+    "zone": "uygun",
+    "point": { "x": 40, "y": 205 },
+    "soilClass": "ZB (Sağlam kireçtaşı)",
+    "groundwaterDepthM": 14.5,
+    "note": "Yüksek taşıma gücü; standart temel ve altyapı hendeği için uygun."
+  },
+  {
+    "id": "S2",
+    "code": "S-02",
+    "zone": "uygun",
+    "point": { "x": 44, "y": 54 },
+    "soilClass": "ZB (Sıkı çakıllı kaya)",
+    "groundwaterDepthM": 13.2,
+    "note": "Drenaj sorunu yok; kazı duvarı kendi kendini tutuyor."
+  },
+  {
+    "id": "S3",
+    "code": "S-03",
+    "zone": "uygun",
+    "point": { "x": 100, "y": 152 },
+    "soilClass": "ZC (Çok sıkı kumlu çakıl)",
+    "groundwaterDepthM": 11.8,
+    "note": "Çok hatlı ortak hendek yerleşimine tam uygun."
+  },
+  {
+    "id": "S4",
+    "code": "S-04",
+    "zone": "onlemli",
+    "point": { "x": 145, "y": 196 },
+    "soilClass": "ZD (Orta katı kil)",
+    "groundwaterDepthM": 5.4,
+    "note": "Temel altı drenaj ve yüzey suyu yönlendirmesi gereklidir."
+  },
+  {
+    "id": "S5",
+    "code": "S-05",
+    "zone": "onlemli",
+    "point": { "x": 198, "y": 158 },
+    "soilClass": "ZD (Siltli kil)",
+    "groundwaterDepthM": 4.8,
+    "note": "Kazı sırasında hafif iksa ve kontrollü kum yataklama önerilir."
+  },
+  {
+    "id": "S6",
+    "code": "S-06",
+    "zone": "onlemli",
+    "point": { "x": 196, "y": 52 },
+    "soilClass": "ZD (Killi kum)",
+    "groundwaterDepthM": 4.2,
+    "note": "Çevre drenajı yapıldığında yapılaşmaya elverişlidir."
+  },
+  {
+    "id": "S7",
+    "code": "S-07",
+    "zone": "uygun_degil",
+    "point": { "x": 260, "y": 127 },
+    "soilClass": "ZE (Gevşek dere alüvyonu)",
+    "groundwaterDepthM": 1.3,
+    "note": "Dere yatağı ve taşkın riski; yapılaşmaya kapalı park/yeşil alan olmalıdır."
+  }
+]

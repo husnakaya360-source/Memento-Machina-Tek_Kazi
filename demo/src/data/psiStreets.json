@@ -1,0 +1,30 @@
+{
+  "institutionA": {
+    "name": "Su idaresi (Gelecek Yıl Kazı Planı)",
+    "streets": [
+      "Atatürk Bulvarı",
+      "Çınar Sokak",
+      "Değirmen Caddesi",
+      "Gülbahçe Sokak",
+      "Ihlamur Caddesi",
+      "Karanfil Sokak",
+      "Meşe Yolu",
+      "Pınarbaşı Caddesi",
+      "Zambak Sokak"
+    ]
+  },
+  "institutionB": {
+    "name": "Elektrik dağıtım şirketi (Gelecek Yıl Kazı Planı)",
+    "streets": [
+      "Akasya Caddesi",
+      "Çınar Sokak",
+      "Defne Sokak",
+      "Fıstıkçamı Yolu",
+      "Ihlamur Caddesi",
+      "Lale Sokak",
+      "Menekşe Caddesi",
+      "Pınarbaşı Caddesi",
+      "Söğütlü Sokak"
+    ]
+  }
+}

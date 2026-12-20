@@ -1,0 +1,58 @@
+{
+  "widthMeters": 300,
+  "heightMeters": 250,
+  "boundary": [
+    { "x": 0, "y": 0 },
+    { "x": 300, "y": 0 },
+    { "x": 300, "y": 250 },
+    { "x": 0, "y": 250 }
+  ],
+  "creekLine": [
+    { "x": 266, "y": 250 },
+    { "x": 258, "y": 190 },
+    { "x": 252, "y": 125 },
+    { "x": 256, "y": 60 },
+    { "x": 248, "y": 0 }
+  ],
+  "zones": [
+    {
+      "id": "uygun",
+      "label": "Uygun alan",
+      "shortLabel": "Uygun",
+      "description": "Sağlam kireçtaşı ve çakıl zemin; standart temel ve hendek çalışmasına elverişli.",
+      "color": "#009E73",
+      "polygon": [
+        { "x": 0, "y": 0 },
+        { "x": 124, "y": 0 },
+        { "x": 124, "y": 250 },
+        { "x": 0, "y": 250 }
+      ]
+    },
+    {
+      "id": "onlemli",
+      "label": "Önlemli alan",
+      "shortLabel": "Önlemli",
+      "description": "Killi zemin ve orta derinlikte yeraltı suyu; drenaj ve zemin iyileştirme tedbiriyle uygun.",
+      "color": "#E69F00",
+      "polygon": [
+        { "x": 124, "y": 0 },
+        { "x": 220, "y": 0 },
+        { "x": 226, "y": 250 },
+        { "x": 124, "y": 250 }
+      ]
+    },
+    {
+      "id": "uygun_degil",
+      "label": "Yapılaşmaya uygun değil (Dere yatağı)",
+      "shortLabel": "Uygun değil",
+      "description": "Gevşek alüvyon ve taşkın koruma şeridi; yapılaşmaya kapalı yeşil koridor.",
+      "color": "#D55E00",
+      "polygon": [
+        { "x": 220, "y": 0 },
+        { "x": 300, "y": 0 },
+        { "x": 300, "y": 250 },
+        { "x": 226, "y": 250 }
+      ]
+    }
+  ]
+}

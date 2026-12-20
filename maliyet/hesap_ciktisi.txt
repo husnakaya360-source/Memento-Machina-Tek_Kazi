@@ -1,0 +1,28 @@
+Metre başına hendek maliyeti
+  1 hat: 3.293 TL
+  2 hat: 5.129 TL
+  3 hat: 7.091 TL
+
+400 m örnek sokak
+  Üç ayrı kazı: 2.963.704 TL
+  Ortak hendek 0-200 m: 1.418.249 TL
+  Ortak hendek 200-300 m: 512.897 TL
+  Ortak hendek 300-400 m: 329.300 TL
+  Ortak kazı toplamı: 2.260.446 TL
+  Fark: 703.257 TL (%23.7)
+
+Taksi kuralıyla kurum payları
+  Su: tek başına 987.901 TL -> ortak 729.198 TL
+  İnternet: tek başına 1.317.202 TL -> ortak 1.058.498 TL
+  Doğalgaz: tek başına 658.601 TL -> ortak 472.750 TL
+
+Ortalama kazı uzunluğu (İBB 2018): 51.2 m
+  1 kurum: kurum başına 168.703 TL
+  2 kurum: kurum başına 131.380 TL
+  3 kurum: kurum başına 121.096 TL
+  Bir kazıyı ortak hendeğe katmanın tasarrufu: 71.410 TL
+  Platform geri ödemesi: yılda 8.4 kazı (ilk yıl 12.6)
+
+Yeni asfaltı kazmanın fazladan bedeli (Denizli 2026): %42
+İstanbul (2018 uzunluk, 2025 fiyat) yama maliyeti: 4.638.742.560 TL; %10'u: 463.874.256 TL
+Trafik: 16 gün daha az kapalı yol -> 22,400 L yakıt, 52.6 ton CO2
