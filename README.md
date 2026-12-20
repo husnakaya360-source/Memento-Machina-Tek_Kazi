@@ -264,9 +264,6 @@ tek-kazi/
 │   ├── proje-taslagi.pdf             Taslağın PDF hali
 │   ├── sunum-ve-juri-hazirligi.md    3 dk konuşma metni, veri kartları, jüri soruları, prova planı
 │   └── antigravity-demo-prompt.md    Demonun güncel sürümü için geliştirme talimatı
-├── sunum/
-│   ├── Tek_Kazi_Ideathon_Sunum.pdf   Jüri sunumu (PDF, teslim edilen)
-│   └── Tek_Kazi_Ideathon_Sunum.pptx  Jüri sunumu (PowerPoint, konuşma notlarıyla)
 ├── maliyet/
 │   ├── maliyet_hesabi.py             Tüm maliyet rakamlarını üreten hesap ve testleri
 │   ├── birim_fiyatlar.csv            Kullanılan belediye birim fiyatları ve kaynakları
