@@ -12,7 +12,7 @@ Aynı caddenin su, kanalizasyon, elektrik, doğalgaz ve internet için farklı k
 | **Çözüm** | Yeni mahallede *önce altyapı, sonra bina*: Altyapı Hazır Belgesi ve konut tavanı. Mevcut caddede federatif çakışma motoru ve gizli eşleştirme ile tek kazı. |
 | **Farkımız** | Mevcut yazılımlar kazıyı kaydedip ceza keser; biz tekrar kazıyı kazı başlamadan yakalarız. |
 | **Maliyet** | Ortalama bir kazı bir kuruma ≈ 169 bin TL; üç kurum ortak kazınca kurum başına ≈ 121 bin TL (%28 az). |
-| **Ekonomik işlevsellik** | Platform, yılda yaklaşık 9 kazıyı ortak hendeğe katarak kendi bedelini çıkarır (600 bin TL yıllık bedel varsayımıyla). |
+| **Ekonomik işlevsellik** | Platform, yılda yaklaşık 9 kazıyı ortak hendeğe katarak kendi bedelini çıkarır (600 bin TL yıllık hizmet bedeliyle). |
 | **Kim yürütür** | Büyükşehirlerde mevcut AYKOME kurulu, diğer illerde önce belediye. Tek Kazı bu kurulların karar destek aracıdır; yeni bir kurum değildir. |
 
 ## İçindekiler
@@ -188,8 +188,8 @@ Platformun müşterisi belediyedir. Tek Kazı boru, kablo ya da hendek finanse e
 
 | Kalem | Değer | Not |
 | --- | --- | --- |
-| Kurulum bedeli | 300 bin TL, ilk yıl bir kez | Varsayım, doğrulanmadı |
-| Yıllık hizmet bedeli | 600 bin TL | Varsayım, doğrulanmadı |
+| Kurulum bedeli | 300 bin TL, ilk yıl bir kez | Tek Kazı fiyat teklifi |
+| Yıllık hizmet bedeli | 600 bin TL | Tek Kazı fiyat teklifi |
 | Bir kazıyı ortak hendeğe katmanın tasarrufu | ≈ 71 bin TL | 51 m’de üç ayrı kazı ≈ 506 bin, ortak ≈ 363 bin TL; fark iki kazıya bölünür |
 | Bir kazıyı tamamen önlemenin tasarrufu | ≈ 169 bin TL | Örneğin yeni kablo yedek borudan kazısız çekilirse |
 | Kendini amorti etmek için gereken | Yılda ≈ 9 birleştirme (ilk yıl ≈ 13) | İstanbul’da yılda 47–55 bin kazı ruhsatı |
@@ -312,4 +312,4 @@ Tam kaynak listesi: [`docs/proje-taslagi.md`](docs/proje-taslagi.md).
 
 ---
 
-**Not:** Demodaki veriler örnektir. Maliyet hesabındaki hendek ölçüleri, trafik varsayımları ve platform bedelleri varsayımdır ve belgelerde öyle işaretlenmiştir. İngiltere ve ABD verileri yurt dışından alınmış karşılaştırma verileridir.
+**Not:** Demodaki veriler örnektir. Maliyet hesabındaki hendek ölçüleri ve trafik değerleri varsayımdır ve belgelerde öyle işaretlenmiştir. İngiltere ve ABD verileri yurt dışından alınmış karşılaştırma verileridir.

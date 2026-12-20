@@ -81,9 +81,9 @@ def birlestirme_tasarrufu(uzunluk: float = ORTALAMA_KAZI_M) -> float:
     return fark / 2
 
 
-# --- Platform geri ödemesi (varsayım) ------------------------------------
-YILLIK_BEDEL_TL = 600_000     # varsayım, doğrulanmadı
-KURULUM_BEDELI_TL = 300_000   # varsayım
+# --- Platform geri ödemesi -------------------------------------------------
+YILLIK_BEDEL_TL = 600_000     # Tek Kazı fiyat teklifi: yıllık hizmet bedeli
+KURULUM_BEDELI_TL = 300_000   # Tek Kazı fiyat teklifi: kurulum bedeli
 
 
 def geri_odeme_kazi_sayisi(yillik_bedel: float = YILLIK_BEDEL_TL) -> float:
